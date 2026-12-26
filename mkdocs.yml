@@ -2,3 +2,4 @@ site_name: Preparing scanned research records for publication
 docs_dir: docs
 theme:
   name: mkdocs
+  - Protect & Sign Offline: protect-and-sign-offline.md
